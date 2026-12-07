@@ -1,0 +1,13 @@
+{
+  "name": "mr-alone-wa-tg",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "telegraf": "latest",
+    "pino": "latest"
+  }
+}
